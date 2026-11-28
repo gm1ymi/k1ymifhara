@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repeaters, Linked System, Nets &amp; Packet — FHARA (W2FHA)</title>
+  <meta name="description" content="Herkimer County ARES/RACES VHF repeaters, 440 MHz linked repeater network, local and regional net schedules, and packet/Winlink nodes maintained by FHARA (W2FHA).">
+  <link rel="icon" type="image/svg+xml" href="assets/images/w2fha-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html" aria-label="FHARA W2FHA Home">
+        <img src="assets/images/w2fha-logo.svg" alt="FHARA W2FHA emblem" width="44" height="44">
+        <span class="brand-text">
+          <span class="brand-title">FHARA · <span class="mono">W2FHA</span></span>
+          <span class="brand-sub">Herkimer County, NY · Est. 1978</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <div class="nav-item" data-dropdown>
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            Club
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="index.html#about">About FHARA &amp; Heritage<span>Club history since 1978 &amp; commemorative patches</span></a>
+            <a href="meetings-club.html#officers">Current Officers<span>Elected club leadership &amp; contacts</span></a>
+            <a href="membership.html#why-join">Why Join FHARA<span>Member benefits &amp; community events</span></a>
+            <a href="meetings-club.html#governance">Constitution &amp; Bylaws<span>Club governance, Silent Keys &amp; archives</span></a>
+          </div>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            Meetings &amp; Events
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="meetings-club.html#location">Monthly Meetings &amp; Directions<span>2nd Wednesday at 7:00 PM · Relocation details</span></a>
+            <a href="meetings-club.html#calendar">Calendar &amp; Breakfast Club<span>Recurring monthly schedule &amp; annual events</span></a>
+            <a href="index.html#about">Field Day &amp; Community Events<span>4th weekend of June, Pumpkin Patrol &amp; more</span></a>
+          </div>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-current="true">
+            On the Air
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="#vhf-repeaters">Herkimer County VHF Repeaters<span>145.110- PL 167.9 &amp; CHIRP CSV download</span></a>
+            <a href="#linked-440">440 MHz Linked Repeater System<span>Regional UHF &amp; VHF linked network</span></a>
+            <a href="#nets">Local &amp; Regional Net Schedules<span>Weekly ARES/RACES &amp; daily traffic nets</span></a>
+            <a href="#packet">Packet Radio &amp; Winlink Nodes<span>Eastnet BBS &amp; Winlink RMS frequencies</span></a>
+          </div>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            Get Licensed
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="licensing-ve.html#ve-exams">ARRL VE Exam Sessions<span>By appointment only · $15 exam fee</span></a>
+            <a href="licensing-ve.html#classes">Licensing Classes<span>13-week Technician course + free 1-yr membership</span></a>
+          </div>
+        </div>
+
+        <div class="nav-item" data-dropdown>
+          <button class="nav-trigger" type="button" aria-expanded="false">
+            Public Service
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="nav-dropdown">
+            <a href="public-service.html#ares-races">Herkimer County ARES / RACES<span>Emergency communications &amp; officials directory</span></a>
+            <a href="public-service.html#skywarn">SKYWARN Weather Spotters<span>NWS Albany severe weather alerts on 145.110</span></a>
+          </div>
+        </div>
+
+        <a class="btn btn-primary btn-sm nav-cta" href="membership.html">Join / Renew</a>
+      </nav>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-header">
+      <strong>FHARA · <span class="mono">W2FHA</span></strong>
+      <button id="mobile-drawer-close" class="mobile-drawer-close" type="button" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="mobile-drawer-body">
+      <div class="mobile-nav-group">
+        <p class="mobile-nav-group-title">Start Here</p>
+        <a href="index.html">Home</a>
+        <a href="membership.html">Join / Renew</a>
+      </div>
+      <div class="mobile-nav-group">
+        <p class="mobile-nav-group-title">On the Air</p>
+        <a href="repeaters-nets.html" aria-current="page">Repeaters, Nets &amp; Packet</a>
+      </div>
+      <div class="mobile-nav-group">
+        <p class="mobile-nav-group-title">Club &amp; Public Service</p>
+        <a href="meetings-club.html">Meetings, Directions &amp; Officers</a>
+        <a href="licensing-ve.html">VE Exams &amp; Licensing Classes</a>
+        <a href="public-service.html">ARES / RACES &amp; SKYWARN</a>
+      </div>
+    </div>
+  </aside>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="pill pill-dark">UNYREPCO Coordinated</span>
+        <span class="pill pill-dark">Emergency Backup Power</span>
+      </div>
+      <h1>Repeaters, Nets &amp; Packet Directory</h1>
+      <p>
+        All Herkimer County VHF repeaters, the 440 MHz linked repeater system, weekly regional nets, and Eastnet/Winlink packet nodes consolidated into one searchable mobile-friendly reference.
+      </p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="tab-group" role="tablist" aria-label="Filter On-the-Air sections">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="all">Show All</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="vhf">Herkimer VHF</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="linked">440 Linked System</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="nets">Area Nets</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="packet">Packet &amp; Nearby</button>
+        </div>
+
+        <!-- 1. Herkimer County VHF Repeaters -->
+        <div id="vhf-repeaters" data-tab-panel="vhf" style="margin-bottom:48px;">
+          <div class="table-toolbar">
+            <div>
+              <h2 style="margin-bottom:4px;">Herkimer County ARES / RACES VHF Repeaters</h2>
+              <p class="card-meta" style="margin:0;">Open for public amateur radio use unless an emergency is declared.</p>
+            </div>
+            <button id="download-chirp-csv" class="btn btn-primary btn-sm" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download CHIRP CSV
+            </button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Frequency</th>
+                  <th>Offset</th>
+                  <th>PL Tone</th>
+                  <th>Location</th>
+                  <th>Operational Notes</th>
+                  <th>Copy</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="mono">145.110 MHz</td>
+                  <td class="mono">-0.600</td>
+                  <td class="mono">167.9 Hz</td>
+                  <td>Spohn Hill (near Columbia Center)</td>
+                  <td>Primary Talk-In &amp; Monday 7 PM Net · Interfaced with NWS Albany weather receiver (Ed W2XAM) · DTMF <span class="mono">325</span> disables PL tone on 145.110 only</td>
+                  <td><button class="copy-btn" type="button" data-copy="145.110- PL 167.9">Copy</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">147.045 MHz</td>
+                  <td class="mono">+0.600</td>
+                  <td class="mono">167.9 Hz</td>
+                  <td>Dairy Hill (North of Dolgeville)</td>
+                  <td>Alternate Meeting Talk-In &amp; Northern Mohawk Valley coverage</td>
+                  <td><button class="copy-btn" type="button" data-copy="147.045+ PL 167.9">Copy</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">147.090 MHz</td>
+                  <td class="mono">+0.600</td>
+                  <td class="mono">167.9 Hz</td>
+                  <td>Herkimer 911 Center / EOC</td>
+                  <td>Adjacent to Herkimer County Community College</td>
+                  <td><button class="copy-btn" type="button" data-copy="147.090+ PL 167.9">Copy</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">146.805 MHz</td>
+                  <td class="mono">-0.600</td>
+                  <td class="mono">71.9 Hz</td>
+                  <td>Aney Hill</td>
+                  <td>Emergency backup power · Standard minus offset</td>
+                  <td><button class="copy-btn" type="button" data-copy="146.805- PL 71.9">Copy</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">147.315 MHz</td>
+                  <td class="mono">+0.600</td>
+                  <td class="mono">71.9 Hz</td>
+                  <td>McCauley Mountain</td>
+                  <td>Northern Herkimer County / Old Forge coverage</td>
+                  <td><button class="copy-btn" type="button" data-copy="147.315+ PL 71.9">Copy</button></td>
+                </tr>
+                <tr>
+                  <td class="mono">146.580 MHz</td>
+                  <td class="mono">Simplex</td>
+                  <td class="mono">None</td>
+                  <td>County-wide Alternate</td>
+                  <td>Herkimer County ARES/RACES alternate simplex channel</td>
+                  <td><button class="copy-btn" type="button" data-copy="146.580 Simplex">Copy</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="callout" style="margin-top:16px;">
+            <strong>Emergency Litz Tone Procedure:</strong> To alert operators of a genuine emergency on county repeaters, key your microphone (PTT) and press DTMF <span class="mono">0</span> for a long count of 5, then state your emergency clearly.
+          </div>
+        </div>
+
+        <!-- 2. 440 MHz / VHF Linked Repeater System -->
+        <div id="linked-440" data-tab-panel="linked" style="margin-bottom:48px;">
+          <div class="table-toolbar">
+            <div>
+              <h2 style="margin-bottom:4px;">440 MHz &amp; VHF Linked Repeater System</h2>
+              <p class="card-meta" style="margin:0;">Built by Bob Verdon (<span class="mono">KA2FWN</span>) &amp; Mike Carl (<span class="mono">KB2AUJ</span>). Network remains under development and subject to change.</p>
+            </div>
+            <input class="search-input" type="search" placeholder="Filter linked repeaters by city or callsign..." data-table-search="linked-table" aria-label="Filter linked repeaters">
+          </div>
+
+          <div class="table-wrap">
+            <table id="linked-table">
+              <thead>
+                <tr>
+                  <th>Band</th>
+                  <th>Frequency</th>
+                  <th>PL Tone</th>
+                  <th>Location</th>
+                  <th>Callsign</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td>UHF</td><td class="mono">442.100+</td><td class="mono">103.5</td><td>Frankfort (Dutch Hill)</td><td class="mono">KA2FWN/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">442.575+</td><td class="mono">103.5</td><td>Utica (Smith Hill)</td><td class="mono">KA2FWN/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">444.400+</td><td class="mono">103.5</td><td>Fonda / Ilion</td><td class="mono">KB2AUJ/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">443.175+</td><td class="mono">103.5</td><td>Waterville</td><td class="mono">KA2FWN/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">449.925+</td><td class="mono">151.4</td><td>Remsen (Star Hill)</td><td class="mono">KB2AUJ/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">443.650+</td><td class="mono">103.5</td><td>Verona</td><td class="mono">KA2NIL/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">443.100+</td><td class="mono">103.5</td><td>Syracuse (Eagle Hill)</td><td class="mono">WA2AUL/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">444.150+</td><td class="mono">71.9</td><td>Auburn</td><td class="mono">W2QYT/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">442.350+</td><td class="mono">103.5</td><td>Oswego (Scriba, Jones Corners)</td><td class="mono">K2QQY/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>UHF</td><td class="mono">443.750+</td><td class="mono">151.4</td><td>Albany (Crawford Road)</td><td class="mono">W2IR/R</td><td><span class="pill pill-navy">Linked</span></td></tr>
+                <tr><td>UHF</td><td class="mono">444.100+</td><td class="mono">100.0</td><td>Chatham</td><td class="mono">WA2PVV/R</td><td><span class="pill pill-amber">Status Unverified</span></td></tr>
+                <tr><td>UHF</td><td class="mono">443.600+</td><td class="mono">110.9</td><td>Rochester</td><td class="mono">N2XFX/R</td><td><span class="pill pill-amber">Status Unverified</span></td></tr>
+                <tr><td>VHF</td><td class="mono">145.330-</td><td class="mono">71.9</td><td>Remsen</td><td class="mono">KB2AUJ/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>VHF</td><td class="mono">147.225+</td><td class="mono">71.9</td><td>Cortland</td><td class="mono">KB2FAF/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>VHF</td><td class="mono">147.000-</td><td class="mono">71.9</td><td>Auburn</td><td class="mono">W2QYT/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>VHF</td><td class="mono">147.315+</td><td class="mono">71.9</td><td>Verona</td><td class="mono">K1DCC/R</td><td><span class="pill pill-success">Active</span></td></tr>
+                <tr><td>VHF</td><td class="mono">145.170-</td><td class="mono">103.5</td><td>Oneida</td><td class="mono">—</td><td><span class="pill pill-amber">Status Unverified</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="card-meta" style="margin-top:12px;">
+            <strong>Planned / Proposed Expansion:</strong> McCauley Mountain (northern Herkimer County) + HF rig link for NYS RACES, plus proposed sites at Old Forge (<span class="mono">KA2FWN/R</span>), Lake George (<span class="mono">KA2FWN/R</span>), Watertown (<span class="mono">KB2AUJ/R</span>), and Long Lake Blue Mountain (<span class="mono">KA2FWN/R</span>).
+          </p>
+        </div>
+
+        <!-- 3. Local & Regional Net Schedules -->
+        <div id="nets" data-tab-panel="nets" style="margin-bottom:48px;">
+          <div class="table-toolbar">
+            <div>
+              <h2 style="margin-bottom:4px;">Local &amp; Regional Net Schedules</h2>
+              <p class="card-meta" style="margin:0;">All times Eastern. Visitors and visiting stations are welcome to check in.</p>
+            </div>
+            <input class="search-input" type="search" placeholder="Search nets by day, county, or frequency..." data-table-search="nets-table" aria-label="Search net schedules">
+          </div>
+
+          <div class="table-wrap">
+            <table id="nets-table">
+              <thead>
+                <tr>
+                  <th>Net Name</th>
+                  <th>Schedule</th>
+                  <th>Frequency &amp; Mode</th>
+                  <th>Net Manager / Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Herkimer County ARES/RACES Net</strong></td>
+                  <td>Mondays · 7:00 PM</td>
+                  <td class="mono">145.110- (PL 167.9)</td>
+                  <td>Alternates: <span class="mono">147.090+</span>, <span class="mono">147.045+</span> (PL 167.9), or <span class="mono">146.580</span> simplex</td>
+                </tr>
+                <tr>
+                  <td><strong>New York State RACES Phone Net</strong></td>
+                  <td>Sundays · 9:00 AM</td>
+                  <td class="mono">3.993.5 MHz LSB</td>
+                  <td>Rusty Seastrum <span class="mono">KE2PW</span></td>
+                </tr>
+                <tr>
+                  <td><strong>NYS RACES Digital Net</strong></td>
+                  <td>Sundays (follows Phone net)</td>
+                  <td class="mono">3.583.5 MHz USB</td>
+                  <td>Olivia 8-500, Thor-22, MFSK-32</td>
+                </tr>
+                <tr>
+                  <td><strong>Central District Emergency Net (CDEN)</strong></td>
+                  <td>2nd Tuesday · 7:00 PM</td>
+                  <td class="mono">147.000-</td>
+                  <td>6 counties · Doug Arvidson <span class="mono">AK2Z</span> (<a href="mailto:AK2Z@arrl.net">AK2Z@arrl.net</a>)</td>
+                </tr>
+                <tr>
+                  <td><strong>Fulton County ARES/RACES Net</strong></td>
+                  <td>Tuesdays · 7:00 PM</td>
+                  <td class="mono">146.700- (PL 100.0)</td>
+                  <td>Don Gifford <span class="mono">WA2EZ</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Onondaga County Radio Emergency Net (OCREN)</strong></td>
+                  <td>1st &amp; 3rd Mondays · 7:30 PM</td>
+                  <td class="mono">147.300+</td>
+                  <td>Vivian Douglas <span class="mono">WA2PUU</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Oneida-Madison Emergency Net (OMEN)</strong></td>
+                  <td>1st &amp; 3rd Tuesdays · 7:15 PM</td>
+                  <td class="mono">145.170-</td>
+                  <td>Doug Arvidson <span class="mono">AK2Z</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Oneida County Traffic &amp; Emergency Net (OCTEN)</strong></td>
+                  <td>Daily · 9:30 PM</td>
+                  <td class="mono">145.170-</td>
+                  <td>Jack <span class="mono">KA2ZNZ</span></td>
+                </tr>
+                <tr>
+                  <td><strong>Otsego County ARES/RACES Net</strong></td>
+                  <td>Thursdays · 7:00 PM</td>
+                  <td class="mono">146.850</td>
+                  <td>Regional ARES/RACES check-in</td>
+                </tr>
+                <tr>
+                  <td><strong>Montgomery County ARES/RACES Net</strong></td>
+                  <td>Thursdays · 7:00 PM</td>
+                  <td class="mono">147.195+</td>
+                  <td>Regional ARES/RACES check-in</td>
+                </tr>
+                <tr>
+                  <td><strong>NYS Phone Traffic &amp; Emergency Net (NYSPTEN)</strong></td>
+                  <td>Daily · 6:00 PM</td>
+                  <td class="mono">~3.925 MHz LSB</td>
+                  <td>Jeff Small <span class="mono">K2JMA</span></td>
+                </tr>
+                <tr>
+                  <td><strong>New York Public Operations</strong></td>
+                  <td>Daily · 10:00 PM</td>
+                  <td class="mono">3.912 / 3.925 MHz</td>
+                  <td>Nightly statewide phone net</td>
+                </tr>
+                <tr>
+                  <td><strong>New York State ARES</strong></td>
+                  <td>As needed</td>
+                  <td class="mono">3.925 MHz</td>
+                  <td>Activated during statewide events</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- 4. Packet Radio, Winlink & Nearby Repeaters -->
+        <div id="packet" data-tab-panel="packet">
+          <div class="grid-2">
+            <div>
+              <h2>Packet Radio &amp; Winlink Nodes</h2>
+              <p class="card-meta">Active regional VHF packet, Eastnet BBS, and Winlink RMS gateways.</p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Freq (MHz)</th>
+                      <th>Callsign</th>
+                      <th>Role / Link</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td class="mono">145.01</td><td class="mono">KE2PW-4</td><td>BBS — Eastnet node</td></tr>
+                    <tr><td class="mono">145.03</td><td class="mono">N6RVA-10</td><td>Winlink RMS</td></tr>
+                    <tr><td class="mono">145.03</td><td class="mono">KP3FT-4</td><td>BBS — Eastnet &amp; VARA HF backbone to PA / K1YMI</td></tr>
+                    <tr><td class="mono">145.05</td><td class="mono">K2DLL</td><td>Winlink RMS &amp; Node</td></tr>
+                    <tr><td class="mono">145.07</td><td class="mono">K1YMI-4</td><td>BBS — UHF backbone to Eastnet &amp; VARA HF to KP3FT</td></tr>
+                    <tr><td class="mono">146.45</td><td class="mono">N2MNT</td><td>Node — Eastnet backbone link to KD2DLL</td></tr>
+                    <tr><td class="mono">147.51</td><td class="mono">N2KGC-4</td><td>BBS — Eastnet node</td></tr>
+                    <tr><td class="mono">147.51</td><td class="mono">W2RGI-2</td><td>BBS — Eastnet node</td></tr>
+                    <tr><td class="mono">147.54</td><td class="mono">NC2C-1</td><td>Node — Link to K2KGC-4 BBS &amp; Eastnet</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <div>
+              <h2>Nearby Area Repeaters</h2>
+              <p class="card-meta">Neighboring valley and regional repeaters reachable from Herkimer County.</p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Area</th>
+                      <th>Frequency</th>
+                      <th>PL Tone</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Utica</td><td class="mono">145.450</td><td>No PL</td></tr>
+                    <tr><td>Cherry Valley</td><td class="mono">145.350</td><td class="mono">167.9</td></tr>
+                    <tr><td>Oneonta</td><td class="mono">146.850</td><td>No PL</td></tr>
+                    <tr><td>Burlington</td><td class="mono">146.715</td><td>No PL</td></tr>
+                    <tr><td>Norwich</td><td class="mono">146.685</td><td>No PL</td></tr>
+                    <tr><td>Walton</td><td class="mono">146.955</td><td class="mono">127.3</td></tr>
+                    <tr><td>Schenectady</td><td class="mono">147.060 / 224.060 / 444.200</td><td>Check local listing</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/w2fha-logo.svg" alt="FHARA W2FHA Emblem" width="44" height="44">
+            <div>
+              <strong>Fort Herkimer Amateur Radio Association, Inc.</strong>
+              <span class="mono" style="color:#FBBF24;font-size:0.9rem;">Callsign W2FHA</span>
+            </div>
+          </div>
+          <p style="font-size:0.9rem;">ARRL Affiliated &amp; Special Service Club · P.O. Box 162, Herkimer, NY 13350 USA</p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Quick Ham Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Page</a></li>
+            <li><a href="meetings-club.html">Meetings, Directions &amp; Officers</a></li>
+            <li><a href="licensing-ve.html">VE Exams &amp; Licensing Classes</a></li>
+            <li><a href="public-service.html">ARES / RACES &amp; SKYWARN</a></li>
+            <li><a href="https://www.weather.gov/aly/" target="_blank" rel="noopener noreferrer">Local Weather (NWS Albany)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-links">
+            <li><a href="membership.html">Join or Renew Membership</a></li>
+            <li>Chris Bouck (<span class="mono">KB4CMF</span>): <a href="tel:+13158680132">(315) 868-0132</a></li>
+            <li><a href="mailto:cbouck01@twcny.rr.com">cbouck01@twcny.rr.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 1978–2026 Fort Herkimer Amateur Radio Association, Inc. (W2FHA).</span>
+        <span>Updated November 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
