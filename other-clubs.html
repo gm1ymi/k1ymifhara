@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Other Area Amateur Radio Clubs — FHARA (W2FHA)</title>
+  <meta name="description" content="Neighboring amateur radio clubs across the Mohawk Valley, Central New York, and Capital District, including meeting schedules, locations, repeaters, and websites.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/w2fha-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="other-clubs">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="site-header"></div>
+  <div id="site-alert"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="pill pill-dark">Mohawk Valley &amp; Central NY</span>
+        <span class="pill pill-dark">Neighboring Clubs</span>
+      </div>
+      <h1>Other Area Amateur Radio Clubs</h1>
+      <p>
+        This directory is available to our neighboring amateur radio clubs and partner organizations sharing meeting schedules, repeaters, and general-interest announcements with FHARA members.
+      </p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="table-toolbar" style="margin-bottom:24px;">
+          <div>
+            <h2 style="margin-bottom:4px;">Regional Club Directory</h2>
+            <p class="card-meta" style="margin:0;">Search by club name, callsign, city, or meeting day.</p>
+          </div>
+          <input class="search-input" type="search" placeholder="Filter clubs by city, name, or callsign..." data-table-search="other-clubs-grid" aria-label="Filter neighboring amateur radio clubs">
+        </div>
+
+        <div id="other-clubs-grid" class="grid-2" data-render="other-clubs"></div>
+
+        <div class="callout" style="margin-top:32px;">
+          <strong>Have an update for your club's listing?</strong> Contact FHARA Webmaster Chris Bouck (<span class="mono">KB4CMF</span>) at <a href="mailto:cbouck01@twcny.rr.com">cbouck01@twcny.rr.com</a> to update meeting times, locations, or website links.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/club-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
