@@ -258,9 +258,8 @@ window.FHARA_DATA = {
   packetNodes: [
     { freq: '145.01', callsign: 'KE2PW-4', role: 'BBS — Eastnet node' },
     { freq: '145.03', callsign: 'N6RVA-10', role: 'Winlink RMS' },
-    { freq: '145.03', callsign: 'KP3FT-4', role: 'BBS — Eastnet & VARA HF backbone to PA / K1YMI' },
     { freq: '145.05', callsign: 'K2DLL', role: 'Winlink RMS & Node' },
-    { freq: '145.07', callsign: 'K1YMI-4', role: 'BBS — UHF backbone to Eastnet & VARA HF to KP3FT' },
+    { freq: '145.07', callsign: 'K1YMI-4', role: 'BBS — VHF Eastnet node' },
     { freq: '146.45', callsign: 'N2MNT', role: 'Node — Eastnet backbone link to KD2DLL' },
     { freq: '147.51', callsign: 'N2KGC-4', role: 'BBS — Eastnet node' },
     { freq: '147.51', callsign: 'W2RGI-2', role: 'BBS — Eastnet node' },
