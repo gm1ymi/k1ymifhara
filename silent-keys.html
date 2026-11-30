@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silent Keys Memorial — FHARA (W2FHA)</title>
+  <meta name="description" content="In memory of Silent Key members of the Fort Herkimer Amateur Radio Club (FHARC) and Fort Herkimer Amateur Radio Association, Inc. (FHARA, W2FHA).">
+  <link rel="icon" type="image/svg+xml" href="assets/images/w2fha-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="silent-keys">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div id="site-header"></div>
+  <div id="site-alert"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="badge-row">
+        <span class="pill pill-dark">In Memoriam</span>
+        <span class="pill pill-dark">FHARC &amp; FHARA, Inc.</span>
+      </div>
+      <h1>Silent Keys Memorial</h1>
+      <p>
+        This page is dedicated in gratitude and remembrance to the members of the Fort Herkimer Amateur Radio Club and Fort Herkimer Amateur Radio Association, Inc. who have gone before us.
+      </p>
+    </div>
+  </section>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="table-toolbar" style="margin-bottom:20px;">
+          <div>
+            <h2 style="margin-bottom:4px;">Honored Silent Key Members</h2>
+            <p class="card-meta" style="margin:0;">Entries tagged <span class="pill pill-amber">Info Requested</span> are missing a verified callsign or date of passing.</p>
+          </div>
+          <input class="search-input" type="search" placeholder="Search by name, callsign, or year..." data-table-search="silent-keys-table" aria-label="Search Silent Keys memorial">
+        </div>
+
+        <div class="table-wrap">
+          <table id="silent-keys-table">
+            <thead>
+              <tr>
+                <th>Last Name</th>
+                <th>First Name</th>
+                <th>Callsign</th>
+                <th>Date of Passing</th>
+                <th>Record Status</th>
+              </tr>
+            </thead>
+            <tbody data-render="silent-keys"></tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-amber" style="margin-top:24px;">
+          <strong>Help Us Keep This Memorial Complete:</strong> If you have missing details or know of a Silent Key member we missed, please notify Chris Bouck (<span class="mono">KB4CMF</span>) at <a href="mailto:cbouck01@twcny.rr.com">cbouck01@twcny.rr.com</a> or <a href="tel:+13158680132">(315) 868-0132</a> so we can honor and update their record.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/club-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
