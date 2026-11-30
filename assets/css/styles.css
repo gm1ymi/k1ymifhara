@@ -267,8 +267,10 @@ p:last-child {
 }
 
 .brand-link img {
-  width: 44px;
-  height: 44px;
+  height: 48px;
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
   flex-shrink: 0;
 }
 
@@ -1268,8 +1270,12 @@ tbody tr:hover {
 }
 
 .footer-brand img {
-  width: 44px;
-  height: 44px;
+  height: 54px;
+  width: auto;
+  background: #FFFFFF;
+  padding: 6px 10px;
+  border-radius: 8px;
+  object-fit: contain;
 }
 
 .footer-brand strong {
