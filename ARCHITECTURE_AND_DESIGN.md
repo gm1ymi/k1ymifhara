@@ -164,6 +164,7 @@ Any newly added HTML can automatically tap into existing behaviors by adding the
 | `data-render="club-documents"` | Populates document download buttons from `FHARA_DATA.documents` |
 | `data-render="other-clubs"` | Populates `.grid-2` neighboring club cards from `FHARA_DATA.otherClubs` |
 | `data-render="silent-keys"` | Populates `<tbody>` memorial rows from `FHARA_DATA.silentKeys` |
+| `data-render="youtube-spotlight"` | Renders the random YouTube `UULF...` long-form uploads-playlist player + channel switcher from `FHARA_DATA.youtubeSpotlight` |
 | `data-site-field="<key>"` | Injects `FHARA_DATA.site[key]` as escaped text (e.g., `mailingAddressShort`) |
 | `data-copy="<text>"` | Delegated click-to-copy button that copies `<text>` and shows `#fhara-toast` |
 | `data-table-search="<id>"` | Live-filters `tbody tr` rows (tables) or `[data-filter-item]` cards as the user types |

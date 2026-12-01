@@ -258,8 +258,9 @@ window.FHARA_DATA = {
   packetNodes: [
     { freq: '145.01', callsign: 'KE2PW-4', role: 'BBS — Eastnet node' },
     { freq: '145.03', callsign: 'N6RVA-10', role: 'Winlink RMS' },
+    { freq: '145.03', callsign: 'KP3FT-4', role: 'BBS — Eastnet & VARA HF backbone to PA / K1YMI' },
     { freq: '145.05', callsign: 'K2DLL', role: 'Winlink RMS & Node' },
-    { freq: '145.07', callsign: 'K1YMI-4', role: 'BBS — VHF Eastnet node' },
+    { freq: '145.07', callsign: 'K1YMI-4', role: 'BBS — UHF backbone to Eastnet & VARA HF to KP3FT' },
     { freq: '146.45', callsign: 'N2MNT', role: 'Node — Eastnet backbone link to KD2DLL' },
     { freq: '147.51', callsign: 'N2KGC-4', role: 'BBS — Eastnet node' },
     { freq: '147.51', callsign: 'W2RGI-2', role: 'BBS — Eastnet node' },
@@ -491,5 +492,34 @@ window.FHARA_DATA = {
     { lastName: 'Reed', firstName: 'John', callsign: 'N2WTF', date: '', needsInfo: true },
     { lastName: 'Dudish', firstName: 'Nick', callsign: 'WB2FAW', date: '', needsInfo: true },
     { lastName: 'Benedict', firstName: 'Marty', callsign: 'W2MVB', date: '', needsInfo: true }
-  ]
+  ],
+
+  // 15. FEATURED AMATEUR RADIO YOUTUBE CHANNELS (Drives front-page random video player)
+  // Uses YouTube's long-form uploads playlist ID (channel ID with leading "UC" changed to "UULF")
+  // so vertical YouTube Shorts are excluded from the 16:9 homepage player.
+  youtubeSpotlight: {
+    maxRecentIndex: 15, // Picks randomly from the newest N+1 uploads on the selected channel
+    channels: [
+      {
+        name: 'Ham Radio 2.0',
+        playlistId: 'UULFKpVMjRE0m60lKCBWhIlo0A',
+        channelUrl: 'https://www.youtube.com/@HamRadio2'
+      },
+      {
+        name: 'Ham Radio Crash Course',
+        playlistId: 'UULFhAu6Cof9KlfFxSbL9ytosQ',
+        channelUrl: 'https://www.youtube.com/playlist?list=UULFhAu6Cof9KlfFxSbL9ytosQ'
+      },
+      {
+        name: 'KM4ACK',
+        playlistId: 'UULFSQhXfGo_68Ta8-2wStAWkw',
+        channelUrl: 'https://www.youtube.com/playlist?list=UULFSQhXfGo_68Ta8-2wStAWkw'
+      },
+      {
+        name: 'The Comms Channel',
+        playlistId: 'UULFjEDZ_R_ypSc-MUBRkiW1lw',
+        channelUrl: 'https://www.youtube.com/playlist?list=UULFjEDZ_R_ypSc-MUBRkiW1lw'
+      }
+    ]
+  }
 };

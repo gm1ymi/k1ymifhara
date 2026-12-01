@@ -550,4 +550,109 @@
       showToast('Downloaded CHIRP CSV for W2FHA repeaters');
     });
   }
+
+  // --------------------------------------------------------------------------
+  // 6. Front-Page Random YouTube Video Spotlight (Option 2: UU Uploads Playlist)
+  // --------------------------------------------------------------------------
+  const videoMount = document.querySelector('[data-render="youtube-spotlight"]');
+  if (videoMount && DATA.youtubeSpotlight && Array.isArray(DATA.youtubeSpotlight.channels) && DATA.youtubeSpotlight.channels.length) {
+    const channels = DATA.youtubeSpotlight.channels;
+    const maxIndex = Math.max(0, Number(DATA.youtubeSpotlight.maxRecentIndex) || 15);
+    let lastKey = '';
+
+    const isLocalFile = window.location.protocol === 'file:';
+
+    function pickVideo(forcedChannelIdx) {
+      let cIdx, vIdx, key;
+      let attempts = 0;
+      do {
+        cIdx = typeof forcedChannelIdx === 'number'
+          ? forcedChannelIdx
+          : Math.floor(Math.random() * channels.length);
+        vIdx = Math.floor(Math.random() * (maxIndex + 1));
+        key = `${cIdx}:${vIdx}`;
+        attempts += 1;
+      } while (key === lastKey && attempts < 8);
+      lastKey = key;
+
+      const ch = channels[cIdx];
+      const embedUrl = `https://www.youtube.com/embed/?listType=playlist&list=${encodeURIComponent(ch.playlistId)}&index=${vIdx}`;
+      const playlistUrl = `https://www.youtube.com/playlist?list=${encodeURIComponent(ch.playlistId)}`;
+
+      const iframe = videoMount.querySelector('#yt-spotlight-iframe');
+      const localFallback = videoMount.querySelector('#yt-local-fallback-link');
+      const activeName = videoMount.querySelector('#yt-active-channel');
+      const openLink = videoMount.querySelector('#yt-open-channel');
+      if (iframe && !isLocalFile) {
+        iframe.src = embedUrl;
+        iframe.title = `${ch.name} — Featured Amateur Radio Video`;
+      }
+      if (localFallback) {
+        localFallback.href = playlistUrl;
+        localFallback.textContent = `Watch ${ch.name} Playlist on YouTube`;
+      }
+      if (activeName) activeName.textContent = ch.name;
+      if (openLink) {
+        openLink.href = ch.channelUrl || playlistUrl;
+        openLink.textContent = `Open ${ch.name} on YouTube`;
+      }
+      videoMount.querySelectorAll('.channel-pill-btn').forEach((btn, idx) => {
+        const isActive = idx === cIdx;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-pressed', String(isActive));
+      });
+    }
+
+    const pillsHtml = channels
+      .map(
+        (ch, idx) =>
+          `<button class="channel-pill-btn" type="button" data-yt-channel="${idx}" aria-pressed="false">${esc(ch.name)}</button>`
+      )
+      .join('');
+
+    const playerHtml = isLocalFile
+      ? `<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;color:#F8FAFC;background:linear-gradient(135deg,#0F172A 0%,#1E3A8A 100%);">
+           <p style="font-weight:700;font-size:1.05rem;margin-bottom:8px;">YouTube Embeds Require HTTP / HTTPS</p>
+           <p style="font-size:0.88rem;color:#CBD5E1;max-width:46ch;margin-bottom:16px;">YouTube blocks embedded playback when an HTML file is opened directly via <code>file://</code> (Error 153). Preview over a local server (<code>python3 -m http.server</code>) or publish to GitHub Pages / your web host to play inline.</p>
+           <a id="yt-local-fallback-link" class="btn btn-light btn-sm" href="#" target="_blank" rel="noopener noreferrer">Watch Playlist on YouTube</a>
+         </div>`
+      : `<iframe
+           id="yt-spotlight-iframe"
+           title="Featured Amateur Radio Video"
+           referrerpolicy="strict-origin-when-cross-origin"
+           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+           allowfullscreen>
+         </iframe>`;
+
+    videoMount.innerHTML = `
+      <div class="video-grid">
+        <div class="video-frame">
+          ${playerHtml}
+        </div>
+        <aside class="card card-accent-top">
+          <span class="pill pill-navy" style="margin-bottom:10px;">Now Showing</span>
+          <h3 id="yt-active-channel" style="margin-bottom:6px;">Featured Channel</h3>
+          <p class="card-meta">
+            Randomly selected from recent uploads across our curated amateur radio YouTube channels. Pick a channel below or shuffle for another video.
+          </p>
+          <div class="channel-pills" role="group" aria-label="Choose a YouTube channel">
+            ${pillsHtml}
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;">
+            <button id="yt-shuffle-btn" class="btn btn-primary btn-sm" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+              Next Random Video
+            </button>
+            <a id="yt-open-channel" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open on YouTube</a>
+          </div>
+        </aside>
+      </div>`;
+
+    videoMount.querySelector('#yt-shuffle-btn').addEventListener('click', () => pickVideo());
+    videoMount.querySelectorAll('[data-yt-channel]').forEach((btn) => {
+      btn.addEventListener('click', () => pickVideo(Number(btn.getAttribute('data-yt-channel'))));
+    });
+
+    pickVideo();
+  }
 })();

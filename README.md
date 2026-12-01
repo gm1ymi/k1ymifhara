@@ -14,6 +14,7 @@ Open **`assets/js/club-data.js`** in any text editor (Notepad, VS Code, etc.) to
 | Update **ARES / RACES Officials** | `aresOfficials` | Leadership table on Public Service page |
 | Update **Other Area Clubs** | `otherClubs` | Searchable regional club directory on Other Area Clubs page |
 | Update **Silent Keys Memorial** | `silentKeys` | Searchable memorial table on Silent Keys page |
+| Add or change **Front-Page YouTube Channels** | `youtubeSpotlight` (`UULF...` long-form playlist IDs) | Random YouTube video player & channel switcher on Home page |
 | Change **Footer address, contacts, or "Last updated" date** | `site` | Footer & mailing address across all pages |
 | Add or rename a **Top Navigation Menu** link | `navigation` | Sticky navbar across all pages |
 | Update **Club PDF links** | `documents` | Governance & Documents section |
