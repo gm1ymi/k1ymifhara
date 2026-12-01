@@ -300,7 +300,7 @@ window.FHARA_DATA = {
 
   // 12. CLUB GOVERNANCE DOCUMENTS & ARCHIVES
   documents: [
-    { label: 'Constitution & Bylaws (PDF)', href: 'http://www.fhara.net/CONSTITUTION_BYLAWS30Mar2024.pdf' },
+    { label: 'Constitution & Bylaws (PDF)', href: '/assets/dacs/CONSTITUTION_BYLAWS30Mar2024.pdf' },
     { label: 'FM Frequencies Sheet (PDF)', href: 'http://www.fhara.net/FM%20FREQS%204%20March%202024.pdf' },
     { label: 'Ham of the Year Application (PDF)', href: 'http://www.fhara.net/Ham_of_the_year_30mar2024.pdf' },
     { label: 'Silent Keys Memorial', href: 'silent-keys.html' },
