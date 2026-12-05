@@ -24,4 +24,4 @@ No build tools, compilers, databases, or servers are required—just save `asset
 ## Before Deploying to `www.fhara.net`
 - **Enable HTTPS:** Renew/install an SSL certificate (e.g., Let's Encrypt, or free automatic SSL via Cloudflare Pages/Netlify) and redirect `http://` -> `https://`.
 - **Confirm P.O. Box ZIP Code:** The previous site listed `Herkimer, NY 13357` on the homepage and `Herkimer, NY 13350` on the Membership page. This build standardizes on **P.O. Box 162, Herkimer, NY 13350** (editable in one place under `site.mailingAddress` in `assets/js/club-data.js`).
-- **Optional Club Photos:** Swap `assets/images/hero-field-day.jpg` and `assets/images/shack-station.jpg` with your own club photographs anytime.
+- **Optional Club Photos:** Swap `assets/images/hero-DART.jpg` and `assets/images/ToGF.jpg` with updated club photographs anytime.

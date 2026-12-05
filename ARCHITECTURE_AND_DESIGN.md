@@ -35,8 +35,8 @@ FHARA/
     │   └── main.js               # Shared layout renderer + interactive UI logic
     └── images/
         ├── w2fha-logo.svg        # Official resized FHARA logo with ARES & RACES emblems (navbar, footer, favicon)
-        ├── hero-field-day.jpg    # Homepage hero photo (16:10 crop)
-        ├── shack-station.jpg     # Homepage About section photo (3:2 crop)
+        ├── hero-DART.jpg         # Homepage hero photo (1376×768, 16:10 crop in hero)
+        ├── ToGF.jpg              # Homepage About section photo (1264×848, 3:2 crop)
         ├── patch-original.png    # Historic 1978 club patch (201×142)
         └── patch-20th-anniversary.png # Historic 1978–1998 patch (167×152, transparent corners)
 ```
